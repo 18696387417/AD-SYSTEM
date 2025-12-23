@@ -1,0 +1,17 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+PyYAML>=6.0
+pillow>=9.0
+numpy>=1.23
+opencv-python>=4.5
+scipy>=1.8
+torch==2.3.1+cpu
+torchvision==0.18.1+cpu
+faiss-cpu>=1.7
+python-multipart>=0.0.9
+ftfy>=6.0.0
+regex>=2021.0.0
+tqdm>=4.65.0
+scikit-learn>=1.0.0
+git+https://github.com/openai/CLIP.git
+

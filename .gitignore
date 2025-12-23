@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pkl
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtualenv
+.venv/
+venv/
+ENV/
+
+# Node
+node_modules/
+dist/
+
+# Vite
+anomaly-detection-frontend/dist/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log
+
+# Docker local
+**/.env
+
+# Deployment bundles (do not upload)
+deploy_bundle/
